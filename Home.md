@@ -1,4 +1,4 @@
-# Tyler's Tech Journal 01
+# Tyler's Tech Journal 
 ## Course Journal
 * [[SEC-335-02]]
 
