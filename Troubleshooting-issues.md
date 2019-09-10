@@ -1,0 +1,1 @@
+* The only troubleshooting issues I had were user input errors, an easy fix..
