@@ -1,0 +1,1 @@
+* fping: (https://www.tecmint.com/ping-multiple-linux-hosts-using-fping/) is a command line tool that is used to send IMCP echo requests to network hosts.
